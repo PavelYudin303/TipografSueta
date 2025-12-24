@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Tipograf.Api/Tipograf.Api.csproj" />
+  <Project Path="Tipograf.Tests/Tipograf.Tests.csproj" />
+  <Project Path="Tipograf/Tipograf.csproj" Id="6318a8bd-d67d-4bcc-9516-3ea790d0ae23" />
+</Solution>
